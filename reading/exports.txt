@@ -1,0 +1,13 @@
+names exported before 100
+01 added 0 removed 0 
+02 added 1 removed 0 shop.Shop.SetCost
+03 added 0 removed 0 
+04 added 2 removed 0 shop.Shop.Hold shop.Shop.Resume
+05 added 2 removed 1 shop.Waits shop.Shop.PlaceAll
+06 added 2 removed 0 shop.Exchanged shop.Shop.Exchange
+07 added 1 removed 0 shop.Shop.CustomerOf
+08 added 0 removed 0 
+09 added 1 removed 0 shop.Shop.Reject
+10 added 1 removed 0 shop.Shop.Deliver
+11 added 0 removed 0 
+12 added 1 removed 0 shop.Shop.Merge
