@@ -1,4 +1,4 @@
-# The numbers of the article about what the agents read, from sessions.csv and exports.txt.
+# The numbers of the article about what the agents read, from sessions.csv, exports.txt and depends.txt.
 import csv, os, collections
 here = os.path.dirname(os.path.abspath(__file__))
 R = list(csv.DictReader(open(os.path.join(here, 'sessions.csv')))); n = len(R)
@@ -18,3 +18,5 @@ print(f"code read {sum(v('read')) / n:.0f}; every interface and the files change
 print('of the', open(os.path.join(here, 'exports.txt')).readline().split()[-1], 'exported names,', end=' ')
 e = [l.split() for l in open(os.path.join(here, 'exports.txt'))][1:]
 print(f"the sessions add {sum(int(x[2]) for x in e)} in all, from {min(int(x[2]) for x in e)} to {max(int(x[2]) for x in e)}, and take away {sum(int(x[4]) for x in e)}")
+d = [l.split() for l in open(os.path.join(here, 'depends.txt'))]; k = int(d[0][1])
+print(f"packages {k}, so {k * (k - 1)} dependencies are possible; the program has {len(d[0]) - 2}, and after the change it has the same ones in {sum(x[1:] == d[0][1:] for x in d[1:])} of {len(d) - 1}")

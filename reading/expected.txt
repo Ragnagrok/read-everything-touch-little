@@ -7,3 +7,4 @@ packages changed: {'script+shop': 10, 'script+server+shop': 1, 'server': 1}
 of the 10 that did not change server, 6 did not read it and 4 read all of it
 code read 41620; every interface and the files changed would be 28682; the difference is 15% of the 83653 that their tools showed them
 of the 100 exported names, the sessions add 11 in all, from 0 to 2, and take away 1
+packages 7, so 42 dependencies are possible; the program has 11, and after the change it has the same ones in 12 of 12

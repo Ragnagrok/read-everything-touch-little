@@ -7,7 +7,8 @@ The evidence of the article *Leer todo, tocar poco* ([español](https://blog.rag
 
 - [`reading/`](reading): what twelve agents read of a program in packages before they changed it, and what they changed. **No agent was run for this.** The sessions are the
   twelve of [strict-go-experiments](https://github.com/Ragnagrok/strict-go-experiments/blob/main/experiment/changes/calibration/RESULTS.md) (Haiku 5.5, plain Go, 2026-12-22), run
-  for another question. `sessions.csv` was taken from their transcripts, which are not here, with `measure.py`; `exports.txt` comes from their diffs, which are public, with `exports.py`.
+  for another question. `sessions.csv` was taken from their transcripts, which are not here, with `measure.py`; `exports.txt` comes from their diffs, which are public, with `exports.py`. So does
+  `depends.txt`, which package imports which before and after each change, with `depends.py`.
 - [`wall/`](wall): the same line of JavaScript against a field with an underscore, which it breaks, and against one with `#`, which it cannot name.
 - [`representation/`](representation): a package that keeps its stock in a list or in a map (`-tags table`), and one `main.go` for both.
 

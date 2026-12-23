@@ -1,0 +1,13 @@
+base 7 batch>script batch>shop batch>tally main>batch main>script main>server script>shop server>journal server>script server>shop server>tally
+01 7 batch>script batch>shop batch>tally main>batch main>script main>server script>shop server>journal server>script server>shop server>tally
+02 7 batch>script batch>shop batch>tally main>batch main>script main>server script>shop server>journal server>script server>shop server>tally
+03 7 batch>script batch>shop batch>tally main>batch main>script main>server script>shop server>journal server>script server>shop server>tally
+04 7 batch>script batch>shop batch>tally main>batch main>script main>server script>shop server>journal server>script server>shop server>tally
+05 7 batch>script batch>shop batch>tally main>batch main>script main>server script>shop server>journal server>script server>shop server>tally
+06 7 batch>script batch>shop batch>tally main>batch main>script main>server script>shop server>journal server>script server>shop server>tally
+07 7 batch>script batch>shop batch>tally main>batch main>script main>server script>shop server>journal server>script server>shop server>tally
+08 7 batch>script batch>shop batch>tally main>batch main>script main>server script>shop server>journal server>script server>shop server>tally
+09 7 batch>script batch>shop batch>tally main>batch main>script main>server script>shop server>journal server>script server>shop server>tally
+10 7 batch>script batch>shop batch>tally main>batch main>script main>server script>shop server>journal server>script server>shop server>tally
+11 7 batch>script batch>shop batch>tally main>batch main>script main>server script>shop server>journal server>script server>shop server>tally
+12 7 batch>script batch>shop batch>tally main>batch main>script main>server script>shop server>journal server>script server>shop server>tally
